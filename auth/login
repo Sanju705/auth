@@ -1,0 +1,9 @@
+fetch('https://dummyjson.com/auth/login', {
+  method: 'POST',
+  headers: { 'Content-Type': 'application/json' },
+  body: JSON.stringify({
+    email: 'kminchelle@redhold.org',
+    password: 'kminchelle1'
+  })
+}).then(r => r.json()).then(console.log)
+
